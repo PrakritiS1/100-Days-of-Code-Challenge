@@ -112,6 +112,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
+| [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 ## Math
 |  |
 | ------- |
@@ -251,6 +252,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
 | ------- |
@@ -261,6 +263,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0146-lru-cache) |
+| [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
 |  |
 | ------- |
