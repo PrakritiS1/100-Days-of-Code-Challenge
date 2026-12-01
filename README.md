@@ -141,11 +141,13 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3360-stone-removal-game](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3360-stone-removal-game) |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
 ## Number Theory
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -369,6 +371,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
 ## Tree
 |  |
 | ------- |
@@ -389,6 +392,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -408,4 +412,20 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
