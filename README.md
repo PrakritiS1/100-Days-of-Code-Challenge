@@ -49,10 +49,12 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [0743-network-delay-time](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0743-network-delay-time) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0743-network-delay-time) |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
@@ -113,6 +115,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Math
 |  |
 | ------- |
@@ -182,6 +185,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Stack
 |  |
 | ------- |
@@ -255,6 +259,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Linked List
 |  |
 | ------- |
@@ -280,6 +285,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 ## Minimax
 |  |
 | ------- |
@@ -428,4 +434,8 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
