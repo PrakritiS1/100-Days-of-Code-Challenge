@@ -186,6 +186,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3863-minimum-operations-to-sort-a-string](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -341,6 +342,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2149-rearrange-array-elements-by-sign](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
 | ------- |
