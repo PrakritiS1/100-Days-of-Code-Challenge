@@ -187,6 +187,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -196,6 +197,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0856-score-of-parentheses](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -335,6 +337,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
