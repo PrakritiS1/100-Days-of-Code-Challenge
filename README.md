@@ -166,6 +166,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## String
 |  |
 | ------- |
@@ -188,6 +189,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -210,6 +212,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Monotonic Stack
 |  |
 | ------- |
