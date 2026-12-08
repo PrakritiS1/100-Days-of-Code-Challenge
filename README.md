@@ -236,6 +236,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0136-single-number](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0136-single-number) |
 | [0089-gray-code](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0089-gray-code) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [0191-number-of-1-bits](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0191-number-of-1-bits) |
 ## Enumeration
 |  |
 | ------- |
@@ -437,6 +438,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
 | [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0191-number-of-1-bits](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0191-number-of-1-bits) |
 ## Merge Sort
 |  |
 | ------- |
