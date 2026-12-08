@@ -127,6 +127,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 ## Math
 |  |
 | ------- |
@@ -294,6 +295,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [0146-lru-cache](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0146-lru-cache) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
+| [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -349,6 +351,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 ## Ordered Set
 |  |
 | ------- |
@@ -444,6 +447,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -454,6 +458,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 ## Merge Sort
 |  |
 | ------- |
@@ -502,4 +507,8 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
