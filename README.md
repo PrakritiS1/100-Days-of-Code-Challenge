@@ -125,6 +125,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Math
 |  |
 | ------- |
@@ -279,6 +280,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Linked List
 |  |
 | ------- |
@@ -407,11 +409,13 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Recursion
 |  |
 | ------- |
@@ -444,6 +448,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0191-number-of-1-bits](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0191-number-of-1-bits) |
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Merge Sort
 |  |
 | ------- |
