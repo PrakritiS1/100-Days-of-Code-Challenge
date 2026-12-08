@@ -124,6 +124,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2256-minimum-average-difference](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2256-minimum-average-difference) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Math
 |  |
 | ------- |
@@ -400,10 +401,12 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Recursion
 |  |
 | ------- |
@@ -433,6 +436,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
 | [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Merge Sort
 |  |
 | ------- |
@@ -477,4 +481,8 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
