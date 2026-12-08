@@ -199,6 +199,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3884-first-matching-character-from-both-ends) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 ## Stack
 |  |
 | ------- |
@@ -237,6 +238,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0089-gray-code](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0089-gray-code) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [0191-number-of-1-bits](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0191-number-of-1-bits) |
+| [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 ## Enumeration
 |  |
 | ------- |
@@ -276,6 +278,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
+| [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 ## Linked List
 |  |
 | ------- |
@@ -336,6 +339,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
+| [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 ## Segment Tree
 |  |
 | ------- |
@@ -439,6 +443,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0191-number-of-1-bits](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0191-number-of-1-bits) |
+| [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 ## Merge Sort
 |  |
 | ------- |
