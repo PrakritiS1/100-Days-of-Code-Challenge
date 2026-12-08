@@ -123,6 +123,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2256-minimum-average-difference) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
+| [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 ## Math
 |  |
 | ------- |
@@ -394,6 +395,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
 | [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
+| [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 ## Tree
 |  |
 | ------- |
@@ -430,6 +432,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
+| [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 ## Merge Sort
 |  |
 | ------- |
