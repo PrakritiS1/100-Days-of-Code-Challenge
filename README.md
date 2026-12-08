@@ -51,6 +51,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -62,6 +63,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [0743-network-delay-time](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0743-network-delay-time) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -120,6 +122,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2256-minimum-average-difference) |
+| [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Math
 |  |
 | ------- |
@@ -459,4 +462,16 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
