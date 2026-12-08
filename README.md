@@ -116,6 +116,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [1357-apply-discount-every-n-orders](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1357-apply-discount-every-n-orders) |
 | [1202-smallest-string-with-swaps](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1202-smallest-string-with-swaps) |
+| [2256-minimum-average-difference](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2256-minimum-average-difference) |
 ## Math
 |  |
 | ------- |
@@ -304,6 +305,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3904-smallest-stable-index-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3904-smallest-stable-index-ii) |
 | [3903-smallest-stable-index-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3903-smallest-stable-index-i) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2256-minimum-average-difference](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2256-minimum-average-difference) |
 ## Zero-Sum Game
 |  |
 | ------- |
