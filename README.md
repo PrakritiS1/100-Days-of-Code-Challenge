@@ -376,6 +376,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0037-sudoku-solver) |
 | [0089-gray-code](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0089-gray-code) |
+| [0052-n-queens-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0052-n-queens-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -385,6 +386,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0037-sudoku-solver) |
+| [0052-n-queens-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0052-n-queens-ii) |
 ## Dancing Links
 |  |
 | ------- |
