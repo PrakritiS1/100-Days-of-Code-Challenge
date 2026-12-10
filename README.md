@@ -129,6 +129,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 | [2295-replace-elements-in-an-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2295-replace-elements-in-an-array) |
+| [0040-combination-sum-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0040-combination-sum-ii) |
 ## Math
 |  |
 | ------- |
@@ -380,6 +381,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0037-sudoku-solver](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0037-sudoku-solver) |
 | [0089-gray-code](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0089-gray-code) |
 | [0052-n-queens-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0052-n-queens-ii) |
+| [0040-combination-sum-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0040-combination-sum-ii) |
 ## Matrix
 |  |
 | ------- |
