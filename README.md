@@ -128,6 +128,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
+| [2295-replace-elements-in-an-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -284,6 +285,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [2295-replace-elements-in-an-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -363,6 +365,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2149-rearrange-array-elements-by-sign](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [2295-replace-elements-in-an-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
