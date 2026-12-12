@@ -205,6 +205,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
+| [3983-subsequence-after-one-replacement](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -375,6 +376,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [0148-sort-list](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0148-sort-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
