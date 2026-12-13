@@ -206,6 +206,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
 | [3983-subsequence-after-one-replacement](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3983-subsequence-after-one-replacement) |
+| [1844-replace-all-digits-with-characters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1844-replace-all-digits-with-characters) |
 ## Stack
 |  |
 | ------- |
