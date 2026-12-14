@@ -130,6 +130,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
 | [2295-replace-elements-in-an-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2295-replace-elements-in-an-array) |
 | [0040-combination-sum-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0040-combination-sum-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Math
 |  |
 | ------- |
@@ -181,6 +182,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## String
 |  |
 | ------- |
@@ -390,6 +392,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | ------- |
 | [0037-sudoku-solver](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0037-sudoku-solver) |
 | [0835-image-overlap](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0835-image-overlap) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Algorithm X
 |  |
 | ------- |
