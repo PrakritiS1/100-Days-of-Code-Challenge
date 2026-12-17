@@ -131,6 +131,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2295-replace-elements-in-an-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2295-replace-elements-in-an-array) |
 | [0040-combination-sum-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0040-combination-sum-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Math
 |  |
 | ------- |
@@ -258,6 +259,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3483-unique-3-digit-even-numbers](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3483-unique-3-digit-even-numbers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Game Theory
 |  |
 | ------- |
