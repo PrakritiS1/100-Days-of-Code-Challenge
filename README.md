@@ -132,6 +132,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0040-combination-sum-ii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0040-combination-sum-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Math
 |  |
 | ------- |
@@ -184,6 +185,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## String
 |  |
 | ------- |
@@ -333,6 +335,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3903-smallest-stable-index-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3903-smallest-stable-index-i) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2256-minimum-average-difference](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -526,4 +529,8 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
