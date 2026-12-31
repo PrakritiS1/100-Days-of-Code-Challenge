@@ -133,6 +133,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [0643-maximum-average-subarray-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0643-maximum-average-subarray-i) |
 ## Math
 |  |
 | ------- |
@@ -358,6 +359,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
 | [1763-longest-nice-substring](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1763-longest-nice-substring) |
+| [0643-maximum-average-subarray-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0643-maximum-average-subarray-i) |
 ## Segment Tree
 |  |
 | ------- |
