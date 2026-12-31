@@ -134,6 +134,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [0643-maximum-average-subarray-i](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0643-maximum-average-subarray-i) |
+| [0053-maximum-subarray](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0053-maximum-subarray) |
 ## Math
 |  |
 | ------- |
@@ -187,6 +188,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [0053-maximum-subarray](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0053-maximum-subarray) |
 ## String
 |  |
 | ------- |
@@ -479,6 +481,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0307-range-sum-query-mutable](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0307-range-sum-query-mutable) |
+| [0053-maximum-subarray](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0053-maximum-subarray) |
 ## Merge Sort
 |  |
 | ------- |
