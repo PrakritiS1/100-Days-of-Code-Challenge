@@ -431,6 +431,7 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 | [2089-find-target-indices-after-sorting-array](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/2089-find-target-indices-after-sorting-array) |
 | [1201-ugly-number-iii](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/1201-ugly-number-iii) |
 | [0004-median-of-two-sorted-arrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0278-first-bad-version) |
 ## Tree
 |  |
 | ------- |
@@ -538,4 +539,8 @@ If you find this repository helpful, consider giving it a **⭐ Star**. Your sup
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PrakritiS1/100-Days-of-Code-Challenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
